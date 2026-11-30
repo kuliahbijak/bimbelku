@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="gelap">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BelajarKu</title>
+  <meta name="description" content="BelajarKu — manajemen bimbingan belajar: jadwal anti-bentrok, presensi, portal belajar, nilai & tryout, tagihan SPP, dan AI Analyst.">
+  <meta name="theme-color" content="#3A3042">
+  <meta name="color-scheme" content="dark light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BelajarKu">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://script.google.com">
+  <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0">
+  <script>
+    /* tema & animasi diterapkan sebelum CSS dirender agar tidak berkedip */
+    (function () { try { var s = JSON.parse(localStorage.getItem('bk:v1:sesi') || 'null'), id = s && s.me ? s.me.id : 'publik', def = s && s.me && s.me.peran === 'wali' ? 'terang' : 'gelap';
+      var t = localStorage.getItem('bk_tema_' + id) || def; document.documentElement.dataset.tema = t === 'terang' ? 'terang' : 'gelap';
+      var a = localStorage.getItem('bk_animasi'); if (a) document.documentElement.dataset.animasi = a; } catch (e) { } })();
+  </script>
+</head>
+<body>
+  <!-- layar pembuka statis: tampil sebelum JavaScript berjalan -->
+  <div id="layar-awal" class="layar-awal" aria-hidden="true">
+    <div class="pemuat"><div class="orbit"><svg class="jejak" viewBox="0 0 78 78"><circle cx="39" cy="39" r="36"/></svg><svg class="cincin" viewBox="0 0 78 78"><circle cx="39" cy="39" r="36"/></svg><div class="inti">BK</div></div>
+      <svg class="ekg" viewBox="0 0 180 36"><path d="M0 18h52l6-10 8 22 7-28 7 24 5-8h95"/></svg>
+      <div class="teks-muat">BelajarKu<span>Menyiapkan ruang belajar…</span></div></div>
+  </div>
+  <div id="progres" class="progres-atas" aria-hidden="true"></div>
+
+  <div id="kerangka" class="app">
+    <aside class="sidebar" aria-label="Navigasi"></aside>
+    <div class="menu-hp-tutup" data-menu-hp aria-hidden="true"></div>
+    <div class="utama">
+      <header class="topbar"></header>
+      <main id="isi" class="isi" tabindex="-1"></main>
+    </div>
+  </div>
+  <nav class="bawah-nav" aria-label="Navigasi bawah"></nav>
+  <div id="toast" class="toast-wadah" aria-live="polite"></div>
+  <noscript><p style="padding:24px;font-family:sans-serif">BelajarKu membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+
+  <script src="./js/config.js?v=1.0.0" defer></script>
+  <script src="./js/core.js?v=1.0.0" defer></script>
+  <script src="./js/api.js?v=1.0.0" defer></script>
+  <script src="./js/kit.js?v=1.0.0" defer></script>
+  <script src="./js/hal-umum.js?v=1.0.0" defer></script>
+  <script src="./js/hal-admin.js?v=1.0.0" defer></script>
+  <script src="./js/hal-akademik.js?v=1.0.0" defer></script>
+  <script src="./js/hal-keuangan.js?v=1.0.0" defer></script>
+  <script src="./js/hal-wali.js?v=1.0.0" defer></script>
+  <script src="./js/hal-ai.js?v=1.0.0" defer></script>
+  <script src="./js/hal-notif.js?v=1.0.0" defer></script>
+  <script src="./js/app.js?v=1.0.0" defer></script>
+</body>
+</html>

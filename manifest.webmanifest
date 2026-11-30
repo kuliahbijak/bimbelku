@@ -1,0 +1,25 @@
+{
+  "name": "BelajarKu — Manajemen Bimbel",
+  "short_name": "BelajarKu",
+  "description": "Jadwal anti-bentrok, presensi, portal belajar, nilai & tryout, tagihan SPP, dan AI Analyst untuk bimbingan belajar.",
+  "id": "./",
+  "start_url": "./#/beranda",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#2B2230",
+  "theme_color": "#3A3042",
+  "lang": "id",
+  "categories": ["education", "productivity", "business"],
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Jadwal", "url": "./#/jadwal", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Tagihan", "url": "./#/tagihan", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Presensi", "url": "./#/presensi", "icons": [{ "src": "./assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
